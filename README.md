@@ -5,6 +5,7 @@ The project from the [Ramekin quick start](https://github.com/ascension-associat
 - `app.sh` is the app.
 - `example.def` is the Apptainer definition file that packages it: [Wolfi](https://github.com/wolfi-dev) plus its `figlet` package, about 6 MiB with no known vulnerabilities.
 - `ramekin.yaml` is the Ramekin project. It has no `releases.github`, so its device takes apps you push rather than published releases.
+- `.github/workflows/scan.yml` builds the image each night and scans it for known vulnerabilities.
 
 Try it on your own R76S (flash it as the quick start shows first):
 
